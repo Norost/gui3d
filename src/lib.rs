@@ -3,8 +3,12 @@
 
 extern crate alloc;
 
-use alloc::{boxed::Box, vec::Vec};
-use core::ops::Deref;
+pub mod math;
+
+use {
+	alloc::{boxed::Box, vec::Vec},
+	core::ops::Deref,
+};
 
 pub use glam::Vec3;
 
